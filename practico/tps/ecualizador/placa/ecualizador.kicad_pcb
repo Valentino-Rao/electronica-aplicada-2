@@ -10900,6 +10900,17 @@
 			(uuid "2a6701a1-86be-490d-a004-6ae7834ff2ff")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/ecualizador.3dshapes/Pote_16mm_Lengueta_90grados.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Rao:TP_Puente_P5.08mm"
 		(layer "F.Cu")
@@ -13872,6 +13883,17 @@
 			(uuid "12155fbb-4308-4f76-976e-4cff6c62c415")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/ecualizador.3dshapes/Jack_3.5mm_PJ307_5pin_Horizontal.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
@@ -15398,6 +15420,17 @@
 			(uuid "eb5ec245-af67-47d6-8566-21b4a414751a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/ecualizador.3dshapes/Pote_16mm_Lengueta_90grados.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Package_DIP:DIP-14_W7.62mm_Socket_LongPads"
 		(layer "F.Cu")
@@ -22903,6 +22936,17 @@
 			(uuid "c8916648-e3a7-4e7c-ae26-8fbd31e00e56")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/ecualizador.3dshapes/Pote_16mm_Lengueta_90grados.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
